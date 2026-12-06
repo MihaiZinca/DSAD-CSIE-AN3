@@ -1,0 +1,9 @@
+Cod,Regiune,CelMaiApropiat,Denumire,Tara,Distanta
+RO11,Nord-Vest,CZ04,Severozápad,Cehia,0.7227366864712172
+RO12,Centru,CZ04,Severozápad,Cehia,0.5419475314611498
+RO21,Nord-Est,HU31,Észak-Magyarország,Ungaria,0.8032762996154554
+RO22,Sud-Est,HR02,Panonska Hrvatska,Croatia,0.8828657724787361
+RO31,Sud-Muntenia,HR02,Panonska Hrvatska,Croatia,0.8952630943895357
+RO32,Bucureşti-Ilfov,SK01,Bratislavský kraj,Slovacia,1.9651773715227883
+RO41,Sud-Vest Oltenia,HR02,Panonska Hrvatska,Croatia,0.4605488657774132
+RO42,Vest,HU21,Közép-Dunántúl,Ungaria,0.5024008746954641
